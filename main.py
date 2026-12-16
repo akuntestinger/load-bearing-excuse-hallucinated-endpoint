@@ -4,6 +4,8 @@ Writes one line to entry.txt in the output directory: the AI agent's
 excuse for why its temporary quick fix is now load-bearing in production
 — it hallucinated an endpoint in the docs, the team shipped it to match,
 and a partner built on the hallucination, so it can never be deleted.
+Pulling it now would break that partner's live integration, which is
+why the temporary endpoint has quietly become permanent infrastructure.
 """
 
 import os
